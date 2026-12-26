@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Lattice State Compiler: a formally verified Lean 4 compiler for uniform superpositions over subgroups and linear-congruence solution sets of (Z/2^q)^d"
+authors:
+  - family-names: Adnan
+    given-names: Muhammad
+    alias: makb1831
+repository-code: "https://github.com/makb1831/lattice-state-compiler"
+license: Apache-2.0
+date-released: 2026-12-27
